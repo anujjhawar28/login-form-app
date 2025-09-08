@@ -1,23 +1,26 @@
 <script setup>
-import LoginForm from './components/LoginForm.vue';
-import Table from './components/Table.vue';
+import LoginForm from "./components/LoginForm.vue";
+import BaseTable from "./components/Table.vue";
 </script>
 
 <template>
   <div class="app-container">
     <LoginForm />
+
+    <BaseTable
+      :headings="['Company', 'Contact', 'Country']"
+      :rows="[['Alfreds Futterkists', 'Maria Anders', 'Germany']]"
+    />
   </div>
-  <br/>
-  <br/>
-    <Table :headings="['Company', 'Contact', 'Country']" :rows="[['Alfreds Futterkists','Maria Anders', 'Germany']]" />
 </template>
 
 <style scoped>
 .app-container {
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: #F6F6F6;
+  background-color: #f6f6f6;
 }
 </style>
